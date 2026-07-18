@@ -1,0 +1,49 @@
+//Apply 'display: flex' to all the flex-classes in this file.
+.flex-wrap, .flex-row, .flex-column, .flex-start, .flex-center, .flex-end, .flex-cross-start, .flex-cross-center, .flex-cross-end, .flex-split, .flex-grow 
+{
+    display: flex;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.flex-row {
+    flex-direction: row;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.flex-start {
+    justify-content: flex-start;
+}
+
+.flex-center {
+    justify-content: center;
+}
+
+.flex-end {
+    justify-content: flex-end;
+}
+
+.flex-cross-start {
+    align-items: flex-start;
+}
+
+.flex-cross-center {
+    align-items: center;
+}
+
+.flex-cross-end {
+    align-items: end;
+}
+
+.flex-split {
+    justify-content: space-between;
+}
+
+.flex-grow {
+    flex: 1;
+}

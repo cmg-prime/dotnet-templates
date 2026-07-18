@@ -1,0 +1,8 @@
+{
+    "$chema": "http://json.schemastore.org/template",
+    "author": "Moritz Goodquist",
+    "classifications": ["Stylesheet"],
+    "identity": "Flex.Style",
+    "name": "Display:flex CSS Rules",
+    "shortName": "flexcss"
+}
