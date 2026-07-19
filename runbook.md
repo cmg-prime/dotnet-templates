@@ -6,4 +6,5 @@
         - learn.microsoft.com/en-us/dotnet/core/tutorials/cli-templates-create-item-template
         - github.com/dotnet/templating/wiki/Reference-for-template.json
 5. Install the template with 'dotnet new install <relative-path-to-template-folder-root>'
+    - NB: dotnet new uninstall <relative-path-to-template-folder-root> works the way you'd expect.
 6. Enter the testing directory to test the template with 'dotnet new <template-name>'
